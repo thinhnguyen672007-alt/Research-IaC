@@ -1,0 +1,66 @@
+{
+  "status": "AUTO_DRAFT_NOT_INDEPENDENTLY_VALIDATED",
+  "policy_count": 458,
+  "parse_status": {
+    "PARSE_OK": 458
+  },
+  "compile_status": {
+    "CHECK_OK": 457,
+    "CHECK_ERROR": 1
+  },
+  "source_check_count": 5530,
+  "targets": {
+    "T1": 1750,
+    "T2": 2876,
+    "T4": 777,
+    "T0": 94,
+    "T3": 33
+  },
+  "mechanisms": {
+    "M2": 2879,
+    "M1": 1672,
+    "M3": 127,
+    "M5": 253,
+    "M8": 384,
+    "M6": 136,
+    "M9": 12,
+    "M0": 9,
+    "M7": 58
+  },
+  "label_status": {
+    "AUTO_DRAFT": 5436,
+    "NEEDS_REVIEW": 94
+  },
+  "source_scope": {
+    "STATIC_ROOT_PATH": 5495,
+    "NO_STATIC_ROOT_PATH": 24,
+    "STATIC_ONLY_COMPILE_ERROR": 11
+  },
+  "policy_counts_by_target": {
+    "T0": 59,
+    "T1": 458,
+    "T2": 416,
+    "T3": 30,
+    "T4": 201
+  },
+  "policy_counts_by_mechanism": {
+    "M0": 6,
+    "M1": 249,
+    "M2": 458,
+    "M3": 85,
+    "M5": 76,
+    "M6": 86,
+    "M7": 27,
+    "M8": 128,
+    "M9": 9
+  },
+  "pilot_calibration_alignment": {
+    "pilot_source_rows": 202,
+    "auto_rows_on_pilot": 203,
+    "line_rule_groups": {
+      "MATCH": 199,
+      "REVIEW_DIFFERENCE": 1
+    },
+    "note": "AI-assisted pilot alignment is diagnostic only, not accuracy or independent agreement."
+  }
+}
