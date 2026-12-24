@@ -1,0 +1,14 @@
+# Local benchmark input (available from the original dataset repository)
+/data/
+# Local execution logs and generated infrastructure state
+/logs/
+__pycache__/
+*.pyc
+.env
+.env.*
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.pem
+*.key
