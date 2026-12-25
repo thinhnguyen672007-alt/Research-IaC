@@ -1,0 +1,286 @@
+{
+  "status": "AI_ASSISTED_REVIEW_SNAPSHOT_NOT_INDEPENDENTLY_VALIDATED",
+  "input_sha256": {
+    "auto_check_classification_v1.csv": "0be088593e27fddc4bb1758dd06d2b32542a22374ae7b20c8d5f2374e5adf63a",
+    "auto_policy_classification_v1.csv": "6bee395efc463af06bdadd47f3073ea7ffa1bcfeffcb6a3f12fda179076444a5",
+    "review_94_checks.csv": "f3ec16232bb7f58a65319bd276c23ff494598c8cb7111b472f998bbe576df1db"
+  },
+  "policy_count": 458,
+  "source_check_count": 5530,
+  "review_rows": 94,
+  "labels_changed": 43,
+  "labels_unchanged_in_review": 51,
+  "review_complete_labels": 42,
+  "review_unresolved_labels": 52,
+  "compile_status": {
+    "CHECK_OK": 457,
+    "CHECK_ERROR": 1
+  },
+  "source_scope": {
+    "STATIC_ROOT_PATH": 5495,
+    "NO_STATIC_ROOT_PATH": 24,
+    "STATIC_ONLY_COMPILE_ERROR": 11
+  },
+  "comparison": [
+    {
+      "scope": "checks",
+      "metric": "total",
+      "before": 5530,
+      "after": 5530,
+      "change": 0
+    },
+    {
+      "scope": "checks",
+      "metric": "complete_labels",
+      "before": 5436,
+      "after": 5478,
+      "change": 42
+    },
+    {
+      "scope": "checks",
+      "metric": "unresolved_labels",
+      "before": 94,
+      "after": 52,
+      "change": -42
+    },
+    {
+      "scope": "checks",
+      "metric": "complete_label_coverage_pct",
+      "before": 98.300181,
+      "after": 99.059675,
+      "change": 0.759494
+    },
+    {
+      "scope": "policies",
+      "metric": "total",
+      "before": 458,
+      "after": 458,
+      "change": 0
+    },
+    {
+      "scope": "policies",
+      "metric": "with_unresolved_labels",
+      "before": 59,
+      "after": 37,
+      "change": -22
+    },
+    {
+      "scope": "policies",
+      "metric": "all_source_checks_have_complete_labels",
+      "before": 399,
+      "after": 421,
+      "change": 22
+    },
+    {
+      "scope": "checks_by_target",
+      "metric": "T0",
+      "before": 94,
+      "after": 51,
+      "change": -43
+    },
+    {
+      "scope": "policies_by_target",
+      "metric": "T0",
+      "before": 59,
+      "after": 36,
+      "change": -23
+    },
+    {
+      "scope": "checks_by_target",
+      "metric": "T1",
+      "before": 1750,
+      "after": 1750,
+      "change": 0
+    },
+    {
+      "scope": "policies_by_target",
+      "metric": "T1",
+      "before": 458,
+      "after": 458,
+      "change": 0
+    },
+    {
+      "scope": "checks_by_target",
+      "metric": "T2",
+      "before": 2876,
+      "after": 2908,
+      "change": 32
+    },
+    {
+      "scope": "policies_by_target",
+      "metric": "T2",
+      "before": 416,
+      "after": 419,
+      "change": 3
+    },
+    {
+      "scope": "checks_by_target",
+      "metric": "T3",
+      "before": 33,
+      "after": 43,
+      "change": 10
+    },
+    {
+      "scope": "policies_by_target",
+      "metric": "T3",
+      "before": 30,
+      "after": 40,
+      "change": 10
+    },
+    {
+      "scope": "checks_by_target",
+      "metric": "T4",
+      "before": 777,
+      "after": 778,
+      "change": 1
+    },
+    {
+      "scope": "policies_by_target",
+      "metric": "T4",
+      "before": 201,
+      "after": 201,
+      "change": 0
+    },
+    {
+      "scope": "checks_by_mechanism",
+      "metric": "M0",
+      "before": 9,
+      "after": 9,
+      "change": 0
+    },
+    {
+      "scope": "policies_by_mechanism",
+      "metric": "M0",
+      "before": 6,
+      "after": 6,
+      "change": 0
+    },
+    {
+      "scope": "checks_by_mechanism",
+      "metric": "M1",
+      "before": 1672,
+      "after": 1672,
+      "change": 0
+    },
+    {
+      "scope": "policies_by_mechanism",
+      "metric": "M1",
+      "before": 249,
+      "after": 249,
+      "change": 0
+    },
+    {
+      "scope": "checks_by_mechanism",
+      "metric": "M2",
+      "before": 2879,
+      "after": 2878,
+      "change": -1
+    },
+    {
+      "scope": "policies_by_mechanism",
+      "metric": "M2",
+      "before": 458,
+      "after": 458,
+      "change": 0
+    },
+    {
+      "scope": "checks_by_mechanism",
+      "metric": "M3",
+      "before": 127,
+      "after": 127,
+      "change": 0
+    },
+    {
+      "scope": "policies_by_mechanism",
+      "metric": "M3",
+      "before": 85,
+      "after": 85,
+      "change": 0
+    },
+    {
+      "scope": "checks_by_mechanism",
+      "metric": "M4",
+      "before": 0,
+      "after": 0,
+      "change": 0
+    },
+    {
+      "scope": "policies_by_mechanism",
+      "metric": "M4",
+      "before": 0,
+      "after": 0,
+      "change": 0
+    },
+    {
+      "scope": "checks_by_mechanism",
+      "metric": "M5",
+      "before": 253,
+      "after": 254,
+      "change": 1
+    },
+    {
+      "scope": "policies_by_mechanism",
+      "metric": "M5",
+      "before": 76,
+      "after": 76,
+      "change": 0
+    },
+    {
+      "scope": "checks_by_mechanism",
+      "metric": "M6",
+      "before": 136,
+      "after": 136,
+      "change": 0
+    },
+    {
+      "scope": "policies_by_mechanism",
+      "metric": "M6",
+      "before": 86,
+      "after": 86,
+      "change": 0
+    },
+    {
+      "scope": "checks_by_mechanism",
+      "metric": "M7",
+      "before": 58,
+      "after": 58,
+      "change": 0
+    },
+    {
+      "scope": "policies_by_mechanism",
+      "metric": "M7",
+      "before": 27,
+      "after": 27,
+      "change": 0
+    },
+    {
+      "scope": "checks_by_mechanism",
+      "metric": "M8",
+      "before": 384,
+      "after": 384,
+      "change": 0
+    },
+    {
+      "scope": "policies_by_mechanism",
+      "metric": "M8",
+      "before": 128,
+      "after": 128,
+      "change": 0
+    },
+    {
+      "scope": "checks_by_mechanism",
+      "metric": "M9",
+      "before": 12,
+      "after": 12,
+      "change": 0
+    },
+    {
+      "scope": "policies_by_mechanism",
+      "metric": "M9",
+      "before": 9,
+      "after": 9,
+      "change": 0
+    }
+  ],
+  "limitations": "AI-assisted review is not an independent accuracy measurement. T0/M0 remain legitimate unresolved codebook boundaries. Counts are static source predicates, not unique requirements, runtime checks, or defects."
+}
