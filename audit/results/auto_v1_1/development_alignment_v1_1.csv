@@ -1,0 +1,124 @@
+task_id,check_id,line_start,evidence,development_expected_target,development_expected_mechanism,auto_target,auto_mechanism,decision
+task_043,C001,9,"count([intent | intent := input.planned_values.root_module.resources[_]; intent.type == ""aws_lex_intent""; intent.values.name; intent.values.fulfillment_activity])",T0,M6,T0,M6,MATCH
+task_044,C001,9,"count([intent | intent := input.planned_values.root_module.resources[_]; intent.type == ""aws_lex_intent""; intent.values.name; intent.values.fulfillment_activity; intent.values.slot])",T0,M6,T0,M6,MATCH
+task_045,C001,9,"count([intent | intent := input.planned_values.root_module.resources[_]; intent.type == ""aws_lex_intent""; intent.values.name; intent.values.fulfillment_activity; intent.values.follow_up_prompt; intent.values.conclusion_statement == false])",T0,M6,T0,M6,MATCH
+task_046,C001,9,"count([intent | intent := input.planned_values.root_module.resources[_]; intent.type == ""aws_lex_intent""; intent.values.name; intent.values.fulfillment_activity; intent.values.conclusion_statement; intent.values.follow_up_prompt == false])",T0,M6,T0,M6,MATCH
+task_047,C001,9,"count([intent | intent := input.planned_values.root_module.resources[_]; intent.type == ""aws_lex_intent""; intent.values.name; intent.values.fulfillment_activity])",T0,M6,T0,M6,MATCH
+task_048,C001,9,"count([intent | intent := input.planned_values.root_module.resources[_]; intent.type == ""aws_lex_intent""; intent.values.name; intent.values.fulfillment_activity])",T0,M6,T0,M6,MATCH
+task_049,C001,9,"count([intent | intent := input.planned_values.root_module.resources[_]; intent.type == ""aws_lex_intent""; intent.values.name; intent.values.fulfillment_activity])",T0,M6,T0,M6,MATCH
+task_050,C001,9,"count([intent | intent := input.planned_values.root_module.resources[_]; intent.type == ""aws_lex_intent""; intent.values.name; intent.values.fulfillment_activity])",T0,M6,T0,M6,MATCH
+task_051,C001,9,"count([intent | intent := input.planned_values.root_module.resources[_]; intent.type == ""aws_lex_intent""; intent.values.name; intent.values.fulfillment_activity.code_hook])",T0,M6,T0,M6,MATCH
+task_054,C001,9,"count([intent | intent := input.planned_values.root_module.resources[_]; intent.type == ""aws_lex_intent""; intent.values.name; intent.values.fulfillment_activity])",T0,M6,T0,M6,MATCH
+task_054,C005,13,"count([instance | instance := input.planned_values.root_module.resources[_]; instance.type == ""aws_connect_instance""; instance.values.identity_management_type; instance.values.inbound_calls_enabled; instance.values.outbound_calls_enabled])",T0,M6,T0,M6,MATCH
+task_055,C001,9,"count([intent | intent := input.planned_values.root_module.resources[_]; intent.type == ""aws_lex_intent""; intent.values.name; intent.values.fulfillment_activity])",T0,M6,T0,M6,MATCH
+task_055,C005,13,"count([instance | instance := input.planned_values.root_module.resources[_]; instance.type == ""aws_connect_instance""; instance.values.identity_management_type; instance.values.inbound_calls_enabled; instance.values.outbound_calls_enabled])",T0,M6,T0,M6,MATCH
+task_056,C001,9,"count([intent | intent := input.planned_values.root_module.resources[_]; intent.type == ""aws_lex_intent""; intent.values.name; intent.values.fulfillment_activity])",T0,M6,T0,M6,MATCH
+task_056,C005,13,"count([instance | instance := input.planned_values.root_module.resources[_]; instance.type == ""aws_connect_instance""; instance.values.identity_management_type == ""SAML""; instance.values.inbound_calls_enabled; instance.values.outbound_calls_enabled])",T0,M6,T0,M6,MATCH
+task_088,C009,27,count(local_exec_count) > 0,T2,M6,T2,M6,MATCH
+task_090,C009,27,count(local_exec_count) > 0,T2,M6,T2,M6,MATCH
+task_121,C012,29,"dependency == ""aws_s3_bucket_ownership_controls.example""",T4,M5,T4,M5,MATCH
+task_129,C001,12,scaling_group_valid(input.resource_changes),T0,M0,T0,M0,MATCH
+task_234,C003,11,net.cidr_is_valid(args.cidr_block),T2,M10,T2,M10,MATCH
+task_237,C006,18,not subnet1 == subnet2,T5,M7,T5,M7,MATCH
+task_239,C003,13,not vpc_resource1 == vpc_resource2,T5,M7,T5,M7,MATCH
+task_241,C005,18,"ami_name == ""ubuntu/images/hvm-ssd/ubuntu-focal-20.04-amd64-server-*""",T2,M2,T2,M2,MATCH
+task_243,C006,18,not subnet1 == subnet2,T5,M7,T5,M7,MATCH
+task_244,C006,19,not subnet1 == subnet2,T5,M7,T5,M7,MATCH
+task_246,C006,22,not subnet1 == subnet2,T5,M7,T5,M7,MATCH
+task_247,C005,15,not vc1 == vc2,T5,M7,T5,M7,MATCH
+task_247,C009,25,not connector1 == connector2,T2,M7,T2,M7,MATCH
+task_248,C005,15,not vc1 == vc2,T5,M7,T5,M7,MATCH
+task_248,C009,25,not connector1 == connector2,T2,M7,T2,M7,MATCH
+task_249,C005,20,not vc1 == vc2,T5,M7,T5,M7,MATCH
+task_249,C009,30,not connector1 == connector2,T2,M7,T2,M7,MATCH
+task_249,C016,45,not vc1 == vc2,T5,M7,T5,M7,MATCH
+task_249,C020,55,not connector1 == connector2,T2,M7,T2,M7,MATCH
+task_250,C005,20,not vc1 == vc2,T5,M7,T5,M7,MATCH
+task_250,C009,30,not connector1 == connector2,T2,M7,T2,M7,MATCH
+task_250,C015,44,not vc1 == vc2,T5,M7,T5,M7,MATCH
+task_250,C019,54,not connector1 == connector2,T2,M7,T2,M7,MATCH
+task_256,C006,18,not subnet1 == subnet2,T5,M7,T5,M7,MATCH
+task_257,C006,18,not subnet1 == subnet2,T5,M7,T5,M7,MATCH
+task_262,C003,13,not user1 == user2,T5,M7,T5,M7,MATCH
+task_272,C004,13,not bucket == other_bucket,T5,M7,T5,M7,MATCH
+task_275,C003,13,not bucket1 == bucket2,T5,M7,T5,M7,MATCH
+task_275,C011,36,not bucket1 == bucket2,T5,M7,T5,M7,MATCH
+task_277,C005,18,"event == ""s3:ObjectCreated:*""",T2,M2,T2,M2,MATCH
+task_277,C012,35,"event == ""s3:ObjectCreated:*""",T2,M2,T2,M2,MATCH
+task_284,C003,14,"method1 == ""POST""",T2,M2,T2,M2,MATCH
+task_284,C004,16,"method2 == ""GET""",T2,M2,T2,M2,MATCH
+task_284,C005,18,"origin == ""https://domain.com""",T2,M2,T2,M2,MATCH
+task_284,C009,31,"method1 == ""POST""",T2,M2,T2,M2,MATCH
+task_284,C010,33,"method2 == ""GET""",T2,M2,T2,M2,MATCH
+task_284,C011,35,"origin == ""https://domain.com""",T2,M2,T2,M2,MATCH
+task_293,C003,12,not bucket == other_bucket,T5,M7,T5,M7,MATCH
+task_293,C010,28,not bucket == other_bucket,T5,M7,T5,M7,MATCH
+task_293,C017,44,not bucket == other_bucket,T5,M7,T5,M7,MATCH
+task_293,C024,60,not bucket == other_bucket,T5,M7,T5,M7,MATCH
+task_294,C003,12,not bucket == other_bucket,T5,M7,T5,M7,MATCH
+task_294,C010,28,not bucket == other_bucket,T5,M7,T5,M7,MATCH
+task_294,C017,44,not bucket == other_bucket,T5,M7,T5,M7,MATCH
+task_294,C024,60,not bucket == other_bucket,T5,M7,T5,M7,MATCH
+task_317,C002,12,"{method | method := cache_behavior.allowed_methods.constant_value[_]} == {""GET"", ""HEAD""}",T2,M2,T2,M2,MATCH
+task_317,C003,13,"{method | method := cache_behavior.cached_methods.constant_value[_]} == {""GET"", ""HEAD""}",T2,M2,T2,M2,MATCH
+task_318,C007,21,"{method | method := cache_behavior.allowed_methods.constant_value[_]} == {""GET"", ""HEAD""}",T2,M2,T2,M2,MATCH
+task_318,C008,22,"{method | method := cache_behavior.cached_methods.constant_value[_]} == {""GET"", ""HEAD""}",T2,M2,T2,M2,MATCH
+task_319,C007,21,"{method | method := cache_behavior.allowed_methods.constant_value[_]} == {""GET"", ""HEAD""}",T2,M2,T2,M2,MATCH
+task_319,C008,22,"{method | method := cache_behavior.cached_methods.constant_value[_]} == {""GET"", ""HEAD""}",T2,M2,T2,M2,MATCH
+task_320,C007,21,"{method | method := cache_behavior.allowed_methods.constant_value[_]} == {""GET"", ""HEAD""}",T2,M2,T2,M2,MATCH
+task_320,C008,22,"{method | method := cache_behavior.cached_methods.constant_value[_]} == {""GET"", ""HEAD""}",T2,M2,T2,M2,MATCH
+task_320,C013,32,"{location | location := restriction.locations.constant_value[_]} == {""US"", ""CA"", ""GB"", ""DE""}",T2,M2,T2,M2,MATCH
+task_321,C003,13,"every subnet in subnets {
+		subnet.address in lb.expressions.subnets.references
+	}",T0,M0,T0,M0,MATCH
+task_321,C017,54,"every subnet in subnets {
+		subnet_valid(subnet, vpc)
+	}",T0,M0,T0,M0,MATCH
+task_321,C023,76,count(subnets) > 1,T3,M6,T3,M6,MATCH
+task_322,C003,13,"every subnet in subnets {
+		subnet.address in lb.expressions.subnets.references
+	}",T0,M0,T0,M0,MATCH
+task_322,C024,73,"every subnet in subnets {
+		subnet_valid(subnet, vpc)
+	}",T0,M0,T0,M0,MATCH
+task_322,C030,95,count(subnets) > 1,T3,M6,T3,M6,MATCH
+task_323,C003,13,"every subnet in subnets {
+		subnet.address in lb.expressions.subnets.references
+	}",T0,M0,T0,M0,MATCH
+task_323,C024,73,"every subnet in subnets {
+		subnet_valid(subnet, vpc)
+	}",T0,M0,T0,M0,MATCH
+task_323,C030,95,count(subnets) > 1,T3,M6,T3,M6,MATCH
+task_324,C006,20,"every subnet in subnets {
+                subnet.address in lb.expressions.subnets.references
+        }",T0,M0,T0,M0,MATCH
+task_351,C004,21,"regex.match(pattern, sprintf(""%v"", [version]))",T2,M3,T2,M3,MATCH
+task_352,C006,27,"regex.match(pattern, sprintf(""%v"", [version]))",T2,M3,T2,M3,MATCH
+task_353,C010,36,"regex.match(pattern, sprintf(""%v"", [version]))",T2,M3,T2,M3,MATCH
+task_354,C011,50,"count([x |
+                resource := input.configuration.root_module.resources[x]
+                resource.type == ""aws_subnet""
+        ]) == 2",T3,M6,T3,M6,MATCH
+task_355,C013,52,"count([x |
+                resource := input.configuration.root_module.resources[x]
+                resource.type == ""aws_subnet""
+        ]) == 2",T3,M6,T3,M6,MATCH
+task_356,C013,52,"count([x |
+                resource := input.configuration.root_module.resources[x]
+                resource.type == ""aws_subnet""
+        ]) == 2",T3,M6,T3,M6,MATCH
+task_357,C013,52,"count([x |
+                resource := input.configuration.root_module.resources[x]
+                resource.type == ""aws_subnet""
+        ]) == 2",T3,M6,T3,M6,MATCH
+task_358,C013,52,"count([x |
+                resource := input.configuration.root_module.resources[x]
+                resource.type == ""aws_subnet""
+        ]) == 2",T3,M6,T3,M6,MATCH
+task_380,C002,17,not is_null(value),T2,M7,T2,M7,MATCH
+task_381,C002,17,not is_null(value),T2,M7,T2,M7,MATCH
+task_389,C009,35,count(valid_instances) > 0,T3,M6,T3,M6,MATCH
+task_392,C009,35,count(valid_instances) > 0,T3,M6,T3,M6,MATCH
+task_453,C007,22,peer_vpc != base_vpc,T5,M2,T5,M2,MATCH
+task_454,C007,22,peer_vpc != base_vpc,T5,M2,T5,M2,MATCH
+task_455,C005,20,peer_vpc != base_vpc,T5,M2,T5,M2,MATCH

@@ -1,0 +1,3 @@
+# Keep blind-review packets, private annotations and sample IDs out of public Git history.
+*
+!.gitignore
