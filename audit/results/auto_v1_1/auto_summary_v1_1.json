@@ -1,0 +1,51 @@
+{
+  "status": "AUTO_V1_1_DRAFT_NOT_INDEPENDENTLY_VALIDATED",
+  "policy_count": 458,
+  "source_check_count": 5530,
+  "compile_status": {
+    "CHECK_OK": 457,
+    "CHECK_ERROR": 1
+  },
+  "parse_status": {
+    "PARSE_OK": 458
+  },
+  "targets": {
+    "T1": 1750,
+    "T2": 2908,
+    "T4": 778,
+    "T0": 23,
+    "T3": 43,
+    "T5": 28
+  },
+  "mechanisms": {
+    "M2": 2878,
+    "M1": 1672,
+    "M3": 127,
+    "M5": 254,
+    "M8": 384,
+    "M6": 136,
+    "M9": 12,
+    "M0": 8,
+    "M10": 1,
+    "M7": 58
+  },
+  "label_status": {
+    "AUTO_DRAFT": 5507,
+    "NEEDS_REVIEW": 23
+  },
+  "unit_roles": {
+    "PREDICATE": 5507,
+    "UNBOUNDED_AGGREGATE": 15,
+    "UNDEFINED_HELPER": 1,
+    "QUANTIFIER_WRAPPER": 7
+  },
+  "changed_label_pairs": 71,
+  "ambiguous_ast_locations": 0,
+  "development_alignment": {
+    "MATCH": 94
+  },
+  "development_alignment_count": 94,
+  "codebook_sha256": "1d019c641ee6a976dbf2dbd071b6a2c56863a0a774d202317fe96052c5ade3e9",
+  "v1_0_engine_sha256": "82539daae75eff833e908bb183f64228fb305f383bf2357ebe75bf3ffd4a82a6",
+  "limitations": "Bounded syntactic provenance, not full Rego dataflow analysis. Development alignment is against AI-assisted decisions and is not independent accuracy. Static source candidates are not actual executions or defects."
+}
