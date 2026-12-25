@@ -1,0 +1,15 @@
+task_id,difficulty,resource,sample_reason
+task_001,5,"aws_cloudwatch_log_group, aws_cloudwatch_log_resource_policy, aws_route53_query_log, aws_route53_zone, aws_iam_policy_document",known_case
+task_020,6,"aws_db_instance, aws_db_subnet_group, aws_elastic_beanstalk_application, aws_elastic_beanstalk_environment, aws_elastic_beanstalk_environment, aws_iam_instance_profile, aws_iam_role, aws_iam_role_policy_attachment, aws_internet_gateway, aws_route_table, aws_route_table_association, aws_route_table_association, aws_security_group, aws_subnet, aws_subnet, aws_vpc",stratified_random
+task_024,2,"aws_route53_record, aws_route53_zone",stratified_random
+task_050,4,"aws_lex_bot, aws_lex_intent",stratified_random
+task_060,5,"aws_iam_role, aws_kinesis_firehose_delivery_stream, aws_s3_bucket, aws_iam_policy_document",stratified_random
+task_067,4,"aws_iam_role, aws_kinesis_firehose_delivery_stream, aws_s3_bucket, aws_iam_policy_document",stratified_random
+task_129,5,"aws_autoscaling_group, aws_ec2_fleet, aws_launch_template, aws_subnet, aws_subnet, aws_vpc, aws_ami",known_case
+task_140,1,aws_redshift_cluster,stratified_random
+task_159,3,"aws_iam_role, aws_lambda_function, archive_file, aws_iam_policy_document",stratified_random
+task_169,3,"aws_dax_cluster, aws_iam_role",stratified_random
+task_330,6,"aws_db_instance, aws_db_subnet_group, aws_security_group, aws_security_group, aws_security_group, aws_security_group, aws_security_group, aws_security_group, aws_subnet, aws_subnet, aws_vpc, aws_availability_zones",stratified_random
+task_418,1,aws_db_instance,stratified_random
+task_430,5,"aws_internet_gateway, aws_route_table, aws_route_table_association, aws_subnet, aws_vpc",stratified_random
+task_452,2,aws_nat_gateway,stratified_random
